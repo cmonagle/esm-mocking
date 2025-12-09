@@ -1,0 +1,13 @@
+{
+  "name": "es-module-mocking",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --experimental-test-module-mocks --test **/*.test.ts"
+  },
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2"
+  }
+}
